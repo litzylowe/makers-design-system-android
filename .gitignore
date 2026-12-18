@@ -6,3 +6,8 @@ node_modules/
 build/
 .build/
 *.xcodeproj/xcuserdata/
+.idea/
+*.iml
+local.properties
+.gradle/
+.cxx/
